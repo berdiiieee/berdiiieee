@@ -1,7 +1,7 @@
 ### Hola, soy Emilio 
 
 Reparo equipos desde la secundaria y llevo más de 7 años en el oficio: lo aprendí en un taller de electrónica, del mostrador a la microsoldadura. Hoy también hago software para negocios reales (sitios web, apps de escritorio y sistemas a la medida) y cofundé **AAT&B**, un estudio de tecnología en Durango, México.
-Ingeniero en Sistemas Computacionales, Tecnico en Programacion y Equipos Electronicos. 
+Ingeniero en Sistemas Computacionales, Tecnico en Reparacion y Soporte de Equipo Electronico y Computo, Tecnico en Programacion. 
 
 🔗 **Portafolio:** [berdiiieee.github.io](https://berdiiieee.github.io)
 
