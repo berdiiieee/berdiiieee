@@ -1,7 +1,7 @@
 ### Hola, soy Emilio 
 
-Reparo equipos desde la secundaria y llevo más de 7 años en el oficio: lo aprendí en un taller de electrónica, del mostrador a la microsoldadura. Hoy también hago software para negocios reales (sitios web, apps de escritorio y sistemas a la medida) y cofundé **AAT&B**, un estudio de tecnología en Durango, México.
-Ingeniero en Sistemas Computacionales, Tecnico en Reparacion y Soporte de Equipo Electronico y Computo, Tecnico en Programacion. 
+Reparo equipos desde la secundaria y llevo más de 7 años en el oficio: lo aprendí en un taller de electrónica, del mostrador a la microsoldadura. Hoy también hago software para negocios reales: sitios web, apps de escritorio y sistemas a la medida.
+Ingeniero en Sistemas Computacionales · Técnico en Reparación y Soporte de Equipo Electrónico y Cómputo · Técnico en Programación. 
 
 🔗 **Portafolio:** [berdiiieee.github.io](https://berdiiieee.github.io)
 
@@ -25,7 +25,7 @@ Fuera del código: diagnóstico a nivel componente, microsoldadura, cámaras de 
 
 ---
 
-**EN.** I've been repairing electronics since middle school and have 7+ years in the trade, learned at an electronics repair shop. Today I also build software for real businesses (websites, desktop apps and custom systems) and co-founded AAT&B, a tech studio in Durango, Mexico.
-Computer Systems Engineering.
+**EN.** I've been repairing electronics since middle school and have 7+ years in the trade, learned at an electronics repair shop. Today I also build software for real businesses: websites, desktop apps and custom systems.
+Computer Systems Engineer · Electronics and computer repair technician · Programming technician.
 
 📫 emilio27mar@hotmail.com
